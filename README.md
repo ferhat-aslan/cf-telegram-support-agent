@@ -1,4 +1,4 @@
-# Agent Starter
+# Telegram Support Agent with Clouflare Agents SDK
 
 ![npm i agents command](./npm-agents-banner.svg)
 
@@ -185,7 +185,7 @@ import { openai } from "@ai-sdk/openai";
 
 // Inside onChatMessage:
 const result = streamText({
-  model: openai("gpt-5.2")
+  model: openai("gpt-5.2"),
   // ...
 });
 ```
@@ -206,7 +206,7 @@ npm install @ai-sdk/anthropic
 import { anthropic } from "@ai-sdk/anthropic";
 
 const result = streamText({
-  model: anthropic("claude-sonnet-4-20250514")
+  model: anthropic("claude-sonnet-4-20250514"),
   // ...
 });
 ```
